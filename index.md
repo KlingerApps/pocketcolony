@@ -11,7 +11,7 @@ Ein entspanntes Aufbau- und Idle-Spiel für iPhone – ohne Werbung, ohne Käufe
 
 Fragen, Fehler oder Ideen? Am schnellsten geht es in der App unter **Einstellungen → Feedback**.
 
-*Questions, bugs or ideas? The quickest way is **Settings → Feedback** in the app, or email: [email address]*
+*Questions, bugs or ideas? The quickest way is **Settings → Feedback** in the app.
 
 ## Datenschutz / Privacy
 
